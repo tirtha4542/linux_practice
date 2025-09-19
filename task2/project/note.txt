@@ -1,0 +1,6 @@
+root@DESKTOP-NFC1O4L:~/linux/task2/project# chmod 544 note.txt
+root@DESKTOP-NFC1O4L:~/linux/task2/project# ls -l
+total 0
+-r-xr--r-- 1 root root 0 Sep 19 12:42 note.txt
+root@DESKTOP-NFC1O4L:~/linux/task2/project#
+
